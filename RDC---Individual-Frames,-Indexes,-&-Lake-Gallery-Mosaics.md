@@ -7,6 +7,7 @@
   * WGS84 Web Mercator (`EPSG 3857`) Projection
 
 These rules create and save a .tif with the proper projection, header information, and transparency for cells of no data. *Note: this process does create another world file (.tfw) but this can be ignored - we won't be using it*
+
 4. Upload original, non-georeferenced scan to `s3://tnris-ls4/scan/<county>/<agency>_<4 digit year>/<2 digit month>-<2 digit day>-<4 digit year>_<roll>-<frame>.tif`
 5. Upload exported, georeferenced .tif from #3 to `s3://tnris-ls4/epsg3857/<county>/<agency>_<4 digit year>/<2 digit month>-<2 digit day>-<4 digit year>_<roll>-<frame>.tif`. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
