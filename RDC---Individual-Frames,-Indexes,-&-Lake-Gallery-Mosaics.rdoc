@@ -52,7 +52,7 @@ Examples:
 * `256` populated for handling the NoData field.
 * WGS84 Web Mercator (`EPSG 3857`) Projection
 
-These rules create and save a .tif with the proper projection, header information, and transparency for cells of no data. *Note: this process does create another world file (.tfw) but this can be ignored - we won't be using it*
+These rules create and save a .tif with the proper projection, header information, and transparency for cells of no data. _Note: this process does create another world file (.tfw) but this can be ignored - we won't be using it_
 
 4. Upload original, non-georeferenced scan to the correct ".../frames/scanned/" directory tree location
 5. Upload exported, georeferenced .tif from #3 to the correct ".../frames/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
