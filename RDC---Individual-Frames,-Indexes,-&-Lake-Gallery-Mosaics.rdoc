@@ -1,0 +1,71 @@
+=== Directory Tree
+
+  tnris-ls4/
+         |---><band>/
+                   |---><county>/
+                               |---><agency>_<yyyy>/
+                                                |--->frames/
+                                                |         |--->scanned/
+                                                |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
+                                                |         |--->georef/
+                                                |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
+                                                |         |--->cog/
+                                                |--->index/
+                                                |         |--->scanned/
+                                                |         |           |---><originator>_<yyyy>_<#>.tif
+                                                |         |--->georef/
+                                                |         |           |---><originator>_<yyyy>_<#>.tif
+                                                |         |--->cog/
+                                                |--->mosaic/
+                                                          |--->georef/
+                                                          |           |--->mosaic.tif
+                                                          |--->cog/
+
+  tnris-ls4/
+         |---><band>/
+                   |---><multi-county agency>/
+                               |---><mission code>/
+                                                |--->frames/
+                                                |         |--->scanned/
+                                                |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
+                                                |         |--->georef/
+                                                |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
+                                                |         |--->cog/
+                                                |--->mosaic/
+                                                          |--->georef/
+                                                          |           |--->mosaic.tif
+                                                          |--->cog/
+
+Band Options:
+* bw
+* rgb
+
+Examples:
+  s3://tnris-ls4/bw/Bexar/txdot_1956/index/georef/05-09-1956_04-53.tif
+  s3://tnris-ls4/rgb/USDA/123456/frames/scanned/05-09-1956_04--53.tif
+
+=== Individual Frames
+
+1. scan frame as .tif as normal. save to the normal folder structure (Q drive?) in the normal organized location.
+2. open the .tif in ArcMap and georeference as per normal instructions (saving separate world file as per normal procedures). typically, georeferencing with the most locale projection is most accurate.
+3. then, with the georeferenced .tif in arcmap, export with the rules:
+* `256` populated for handling the NoData field.
+* WGS84 Web Mercator (`EPSG 3857`) Projection
+
+These rules create and save a .tif with the proper projection, header information, and transparency for cells of no data. *Note: this process does create another world file (.tfw) but this can be ignored - we won't be using it*
+
+4. Upload original, non-georeferenced scan to the correct ".../frames/scanned/" directory tree location
+5. Upload exported, georeferenced .tif from #3 to the correct ".../frames/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
+
+=== Lake Gallery Mosaics
+
+6. Pull all the individual georeferenced frames into mosaic'n software (probably ERDAS).
+7. Perform the mosaic'n functionality and export.
+8. Open the export in ArcMap and perform #3 with the same rules.
+9. Upload exported, georeferenced mosaic .tif from #8 to `the correct ".../mosaic/georef" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
+
+=== Indexes
+
+10. Perform steps #1-3 as if the index is an individual frame.
+11. Upload original, non-georeferenced scan to the correct ".../index/scanned/" directory tree location
+12. Upload exported, georeferenced .tif from #10 to `the correct ".../index/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
