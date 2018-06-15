@@ -38,11 +38,11 @@
 
 Band Options:
 * bw
-* rgb
+* nc
 
 Examples:
   s3://tnris-ls4/bw/Bexar/txdot_1956/index/georef/05-09-1956_04-53.tif
-  s3://tnris-ls4/rgb/USDA/123456/frames/scanned/05-09-1956_04--53.tif
+  s3://tnris-ls4/nc/USDA/123456/frames/scanned/05-09-1956_04--53.tif
 
 === Individual Frames
 
