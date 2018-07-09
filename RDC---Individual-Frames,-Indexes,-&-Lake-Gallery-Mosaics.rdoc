@@ -69,3 +69,14 @@ These rules create and save a .tif with the proper projection, header informatio
 10. Perform steps #1-3 as if the index is an individual frame.
 11. Upload original, non-georeferenced scan to the correct ".../index/scanned/" directory tree location
 12. Upload exported, georeferenced .tif from #10 to `the correct ".../index/georef/" directory tree location. Make public with 'public-read' ACL. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
+
+=== Output Mapfile
+
+Process output will be a WMS Service for each collection. The link will be:
+  http://mapserver.tnris.org/wms/?map=/mapfiles/<collection mapfile name>.map
+
+Collection Mapfile Naming Convention (all lowercase with natural spaces supplemented with underscores):
+  <county name>_<agency name>_<yyyy>_<type>.map
+-- or --
+  <multi-county agency>_<mission code>_<type>.map
+where type is 'frames', 'index', or 'mosaic'
