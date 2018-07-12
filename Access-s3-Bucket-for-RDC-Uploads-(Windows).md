@@ -1,6 +1,6 @@
 AWS Suggests: [Cloudberry](http://www.cloudberrylab.com/free-amazon-s3-explorer-cloudfront-IAM.aspx)
 
-Speak with devs about getting you a user with an access key, secret key, and proper 'tnris-ls4' bucket permissions.
+Prerequisite: Speak with IS Team about getting you a user with an access key, secret key, and proper 'tnris-ls4' bucket permissions.
 
 1. visit the site above and download (.exe). on download the site presents you with an activation key: leave the site up so you can use it
 2. double click the .exe to run the installer
