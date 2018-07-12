@@ -80,3 +80,6 @@ Collection Mapfile Naming Convention (all lowercase with natural spaces suppleme
 -- or --
   <multi-county agency>_<mission code>_<type>.map
 where type is 'frames', 'index', or 'mosaic'
+
+List all mapfiles (available services):
+  http://tnris-ls4.s3.amazonaws.com/mapfiles/index.html
