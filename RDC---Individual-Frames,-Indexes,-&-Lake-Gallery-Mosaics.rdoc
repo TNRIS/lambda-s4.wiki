@@ -82,4 +82,4 @@ Collection Mapfile Naming Convention (all lowercase with natural spaces suppleme
 where type is 'frames', 'index', or 'mosaic'
 
 List all mapfiles (available services):
-  http://tnris-ls4.s3.amazonaws.com/mapfiles/index.html
+  http://tnris-ls4.s3.amazonaws.com/services
