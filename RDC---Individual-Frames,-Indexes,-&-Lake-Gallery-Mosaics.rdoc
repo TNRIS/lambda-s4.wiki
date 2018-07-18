@@ -9,17 +9,14 @@
                                                 |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
                                                 |         |--->georef/
                                                 |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
-                                                |         |--->cog/
                                                 |--->index/
                                                 |         |--->scanned/
                                                 |         |           |---><originator>_<yyyy>_<#>.tif
                                                 |         |--->georef/
                                                 |         |           |---><originator>_<yyyy>_<#>.tif
-                                                |         |--->cog/
                                                 |--->mosaic/
                                                           |--->georef/
                                                           |           |--->mosaic.tif
-                                                          |--->cog/
 
   tnris-ls4/
          |---><band>/
@@ -30,11 +27,9 @@
                                                 |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
                                                 |         |--->georef/
                                                 |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
-                                                |         |--->cog/
                                                 |--->mosaic/
                                                           |--->georef/
                                                           |           |--->mosaic.tif
-                                                          |--->cog/
 
 Band Options:
 * bw
@@ -54,21 +49,21 @@ Examples:
 
 These rules create and save a .tif with the proper projection, header information, and transparency for cells of no data. <em>Note: this process does create another world file (.tfw) but this can be ignored - we won't be using it</em>
 
-4. Upload original, non-georeferenced scan to the correct ".../frames/scanned/" directory tree location. Make public with 'public-read' ACL.
-5. Upload exported, georeferenced .tif from #3 to the correct ".../frames/georef/" directory tree location. Make public with 'public-read' ACL. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
+4. Upload original, non-georeferenced scan to the correct ".../frames/scanned/" directory tree location. 
+5. Upload exported, georeferenced .tif from #3 to the correct ".../frames/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
 === Lake Gallery Mosaics
 
 6. Pull all the individual georeferenced frames into mosaic'n software (probably ERDAS).
 7. Perform the mosaic'n functionality and export.
 8. Open the export in ArcMap and perform #3 with the same rules.
-9. Upload exported, georeferenced mosaic .tif from #8 to `the correct ".../mosaic/georef" directory tree location. Make public with 'public-read' ACL. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
+9. Upload exported, georeferenced mosaic .tif from #8 to `the correct ".../mosaic/georef" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
 === Indexes
 
 10. Perform steps #1-3 as if the index is an individual frame.
 11. Upload original, non-georeferenced scan to the correct ".../index/scanned/" directory tree location
-12. Upload exported, georeferenced .tif from #10 to `the correct ".../index/georef/" directory tree location. Make public with 'public-read' ACL. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
+12. Upload exported, georeferenced .tif from #10 to `the correct ".../index/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
 === Output Mapfile
 
