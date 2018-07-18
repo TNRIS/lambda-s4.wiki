@@ -11,9 +11,9 @@
                                                 |         |           |---><mm>-<dd>-<yy>_<roll>-<frame #>.tif
                                                 |--->index/
                                                 |         |--->scanned/
-                                                |         |           |---><originator>_<yy>_<#>.tif
+                                                |         |           |---><originator>_<yyyy>_<#>.tif
                                                 |         |--->georef/
-                                                |         |           |---><originator>_<yy>_<#>.tif
+                                                |         |           |---><originator>_<yyyy>_<#>.tif
                                                 |--->mosaic/
                                                           |--->georef/
                                                           |           |--->mosaic.tif
