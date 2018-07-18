@@ -6,14 +6,14 @@
                                |---><agency>_<yyyy>/
                                                 |--->frames/
                                                 |         |--->scanned/
-                                                |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
+                                                |         |           |---><mm>-<dd>-<yy>_<roll>-<frame #>.tif
                                                 |         |--->georef/
-                                                |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
+                                                |         |           |---><mm>-<dd>-<yy>_<roll>-<frame #>.tif
                                                 |--->index/
                                                 |         |--->scanned/
-                                                |         |           |---><originator>_<yyyy>_<#>.tif
+                                                |         |           |---><originator>_<yy>_<#>.tif
                                                 |         |--->georef/
-                                                |         |           |---><originator>_<yyyy>_<#>.tif
+                                                |         |           |---><originator>_<yy>_<#>.tif
                                                 |--->mosaic/
                                                           |--->georef/
                                                           |           |--->mosaic.tif
@@ -24,9 +24,9 @@
                                |---><mission code>/
                                                 |--->frames/
                                                 |         |--->scanned/
-                                                |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
+                                                |         |           |---><mm>-<dd>-<yy>_<roll>-<frame #>.tif
                                                 |         |--->georef/
-                                                |         |           |---><mm>-<dd>-<yyyy>_<roll>-<frame #>.tif
+                                                |         |           |---><mm>-<dd>-<yy>_<roll>-<frame #>.tif
                                                 |--->mosaic/
                                                           |--->georef/
                                                           |           |--->mosaic.tif
@@ -36,8 +36,8 @@ Band Options:
 * nc
 
 Examples:
-  s3://tnris-ls4/bw/Bexar/txdot_1956/index/georef/05-09-1956_04-53.tif
-  s3://tnris-ls4/nc/USDA/123456/frames/scanned/05-09-1956_04--53.tif
+  s3://tnris-ls4/bw/Bexar/txdot_1956/index/georef/05-09-56_04-53.tif
+  s3://tnris-ls4/nc/USDA/123456/frames/scanned/05-09-56_04-53.tif
 
 === Individual Frames
 
