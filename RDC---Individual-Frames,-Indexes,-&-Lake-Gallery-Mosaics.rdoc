@@ -52,12 +52,16 @@ These rules create and save a .tif with the proper projection, header informatio
 4. Upload original, non-georeferenced scan to the correct ".../frames/scanned/" directory tree location. 
 5. Upload exported, georeferenced .tif from #3 to the correct ".../frames/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
-=== Lake Gallery Mosaics
+=== Lake Gallery Mosaics - "mosaic.tif"
+
+  All mosaics MUST be named "mosaic.tif" and stored in the proper location
 
 6. Pull all the individual georeferenced frames into mosaic'n software (probably ERDAS).
 7. Perform the mosaic'n functionality and export.
 8. Open the export in ArcMap and perform #3 with the same rules.
 9. Upload exported, georeferenced mosaic .tif from #8 to `the correct ".../mosaic/georef" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
+
+  Note: Mosaics can get really large. They have successfully been processed when sized slightly > 700mb but that is about the limit. If dealing with a larger mosaic, contact Devs for compression or workaround options
 
 === Indexes
 
