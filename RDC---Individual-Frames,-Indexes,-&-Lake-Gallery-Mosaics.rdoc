@@ -44,8 +44,8 @@ Examples:
 1. scan frame as .tif as normal. save to the normal folder structure (Q drive?) in the normal organized location.
 2. open the .tif in ArcMap and georeference as per normal instructions (saving separate world file as per normal procedures). typically, georeferencing with the most locale projection is most accurate.
 3. then, with the georeferenced .tif in arcmap, export with the rules:
-* `256` populated for handling the NoData field.
-* WGS84 Web Mercator (`EPSG 3857`) Projection
+  * `256` populated for handling the NoData field.
+  * WGS84 Web Mercator (`EPSG 3857`) Projection
 
 These rules create and save a .tif with the proper projection, header information, and transparency for cells of no data. <em>Note: this process does create another world file (.tfw) but this can be ignored - we won't be using it</em>
 
