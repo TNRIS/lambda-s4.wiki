@@ -16,7 +16,7 @@
                                                 |         |           |---><originator>_<yyyy>_<#>.tif
                                                 |--->mosaic/
                                                           |--->georef/
-                                                          |           |--->mosaic.tif
+                                                          |           |--->mosaic<tile #>.tif
 
   tnris-ls4/
          |---><band>/
@@ -29,7 +29,7 @@
                                                 |         |           |---><mm>-<dd>-<yy>_<roll>-<frame #>.tif
                                                 |--->mosaic/
                                                           |--->georef/
-                                                          |           |--->mosaic.tif
+                                                          |           |--->mosaic<tile #>.tif
 
 Band Options:
 * bw
@@ -52,22 +52,35 @@ These rules create and save a .tif with the proper projection, header informatio
 4. Upload original, non-georeferenced scan to the correct ".../frames/scanned/" directory tree location. 
 5. Upload exported, georeferenced .tif from #3 to the correct ".../frames/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
-=== Lake Gallery Mosaics - "mosaic.tif"
+=== Lake Gallery Mosaics - "mosaic<tile #>.tif"
 
-  All mosaics MUST be named "mosaic.tif" and stored in the proper location
+  All mosaics MUST be named "mosaic<tile #>.tif" and stored in the proper location
 
 6. Pull all the individual georeferenced frames into mosaic'n software (probably ERDAS).
-7. Perform the mosaic'n functionality and export.
-8. Open the export in ArcMap and perform #3 with the same rules.
-9. Upload exported, georeferenced mosaic .tif from #8 to `the correct ".../mosaic/georef" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
+7. Perform the mosaic'n functionality and export IMG.
+8. Open the IMG export in ArcMap and perform #3 GeoTiff export with the same rules.
+9. Open/Add the GeoTiff to the ArcMap session. You can remove the IMG also.
+10. In ArcMap alongside the GeoTiff, bring in the 'USGS_Quad16th' shapefile from the 'USGS Quadrangle Indicies' download from tnris.org.
+* Download here: https://tnris-datadownload.s3.amazonaws.com/d/usgs-indices/state/tx/usgs-indices_tx.zip
+11. Select the quad 16th polygons which overlap the extent of the mosaic. Right click, and add to map as new Selection Layer.
+12. Open the SplitRaster tool. Set the following inputs:
+* Output Base: mosaic
+* Output Folder: <any empty directory where all the new cut/split up rasters can be dumped>
+* Split Method: POLYGON_FEATURES
+* Split Polygon Layer: <choose the selection layer created in step #11>
+* Format: TIFF
+* Resample: Nearest
+* Under Other settings dropdown section at the bottom, set NoDataValue: 256
+13. The tool may take some time. The output folder will be filled with GeoTiffs for each USGS Quad 16th polygon. Each will be incrementally named: "mosaic<tile #>.tif" with an example being "mosaic12.tif" starting with number 0
+14. When finished, upload all the exported georeferenced mosaic<tile #>.tif files from #12 & #13 to `the correct ".../mosaic/georef" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
-  Note: Mosaics can get really large. They have successfully been processed when sized slightly > 700mb but that is about the limit. If dealing with a larger mosaic, contact Devs for compression or workaround options
+  Note: Mosaics can get really large. They must be split in this method to properly run
 
 === Indexes
 
-10. Perform steps #1-3 as if the index is an individual frame.
-11. Upload original, non-georeferenced scan to the correct ".../index/scanned/" directory tree location
-12. Upload exported, georeferenced .tif from #10 to `the correct ".../index/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
+15. Perform steps #1-3 as if the index is an individual frame.
+16. Upload original, non-georeferenced scan to the correct ".../index/scanned/" directory tree location
+17. Upload exported, georeferenced .tif from #10 to `the correct ".../index/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
 === Output Mapfile
 
