@@ -31,6 +31,14 @@
                                                           |--->georef/
                                                           |           |--->mosaic<tile #>.tif
 
+  tnris-ls4/
+         |---><band>/
+                   |--->StratMap/
+                               |---><area label>_<yyyy>/
+                                                |--->mosaic/
+                                                          |--->georef/
+                                                          |           |---><stratmap name using dashes>_<quad id>_<yyyymmdd>.tif
+
 Band Options:
 * bw
 * nc
