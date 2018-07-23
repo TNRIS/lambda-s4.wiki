@@ -34,7 +34,7 @@
   tnris-ls4/
          |---><band>/
                    |--->StratMap/
-                               |---><area label>_<yyyy>/
+                               |---><area label>_<yyyy>_<size>in/
                                                 |--->mosaic/
                                                           |--->georef/
                                                           |           |---><stratmap name using dashes>_<quad id>_<yyyymmdd>.tif
