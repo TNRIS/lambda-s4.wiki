@@ -37,7 +37,7 @@
                                |---><area label>_<yyyy>_<size>in/
                                                 |--->mosaic/
                                                           |--->georef/
-                                                          |           |---><stratmap name using dashes>_<quad id>_<yyyymmdd>.tif
+                                                          |           |---><stratmap name using dashes for separator>_<quad id>_<yyyymmdd>.tif
 
 Band Options:
 * bw
