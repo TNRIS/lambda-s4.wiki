@@ -11,7 +11,7 @@
                                                 |         |           |---><mm>-<dd>-<yy>_<roll>-<frame #>.tif
                                                 |--->index/
                                                 |         |--->scanned/
-                                                |         |           |---><originator>_<yyyy>_<sheet #>_<tile #>.tif
+                                                |         |           |---><originator>_<yyyy>_<sheet #>.tif
                                                 |         |--->georef/
                                                 |         |           |---><originator>_<yyyy>_<sheet #>_<tile #>.tif
                                                 |--->mosaic/
@@ -91,7 +91,7 @@ Examples:
 SUPER IMPORTANT: uploaded indexes must be split with each split tile raster named "<originator>_<yyyy>_<sheet #>_<tile #>.tif" or the process WILL NOT WORK
 
 1. Perform steps Individual Frames #1-3 as if the index is an individual frame.
-2. Upload original, non-georeferenced scan to the correct ".../index/scanned/" directory tree location
+2. Upload original, non-georeferenced scan to the correct ".../index/scanned/" directory tree location. This original should be named "<originator>_<yyyy>_<sheet #>.tif" since (as an original) it is not chopped up for serving.
 3. In ArcMap alongside the GeoTiff, bring in the 'USGS_Quad16th' shapefile from the 'USGS Quadrangle Indicies' download from tnris.org.
     * Download here: https://tnris-datadownload.s3.amazonaws.com/d/usgs-indices/state/tx/usgs-indices_tx.zip
 4. Select the quad 16th polygons which overlap the extent of the index. Right click, and add to map as new Selection Layer.
