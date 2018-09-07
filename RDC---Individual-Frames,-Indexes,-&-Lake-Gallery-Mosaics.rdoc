@@ -62,6 +62,8 @@ Examples:
 4. Upload original, non-georeferenced scan to the correct ".../frames/scanned/" directory tree location. 
 5. Upload exported, georeferenced .tif from #3 to the correct ".../frames/georef/" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
+    Note: since mulitple copies of a frame can exist as varying DPIs, the filename can include an "_<dpi #>dpi" suffix after the frame # but before the file format. Example: "<mm>-<dd>-<yy>_<roll>-<frame #>_<dpi #>dpi.tif"
+
 === Lake Gallery Mosaics
 
   SUPER IMPORTANT: uploaded mosaics must be split with each split tile raster named "mosaic<tile #>.tif" or the process WILL NOT WORK
@@ -107,6 +109,8 @@ SUPER IMPORTANT: uploaded indexes must be split with each split tile raster name
 7. When finished, upload all the exported georeferenced <originator>_<yyyy>_<sheet #>_<tile #>.tif files from #5 & #6 to `the correct ".../index/georef" directory tree location. Only the .tif needs to be uploaded; ignore the .ovr and all other associated files which are created in the process.
 
     Note: Indexes can get really large. They must be split in this method to properly run
+
+    Note 2: since mulitple copies of an index can exist as varying DPIs, the filename can include an "_<dpi #>dpi_" after the sheet # but before the tile number. Example: "<originator>_<yyyy>_<sheet #>_<dpi #>dpi_<tile #>.tif"
 
 === Output Mapfile
 
